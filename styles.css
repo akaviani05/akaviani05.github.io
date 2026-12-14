@@ -1,7 +1,7 @@
 :root {
     --ink: #264966;
-    --link: #2366a5;
-    --red: #b3323b;
+    --link: #3273b3;
+    --red: #dd3636;
 }
 
 body {
@@ -28,6 +28,7 @@ a {
     text-underline-offset: .18em;
 }
 
+#about p a { color: #2366a5; }
 a:hover, a:focus-visible { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 
@@ -72,10 +73,9 @@ h1 span:not([hidden]) {
 .email, .profiles a {
     font-weight: 600;
     color: var(--ink);
-    display: flex;
-    align-items: center;
-    gap: .45rem;
 }
+
+.profiles a { white-space: nowrap; }
 
 .profiles {
     display: flex;
@@ -87,7 +87,10 @@ h1 span:not([hidden]) {
 .contact svg {
     width: 1.2em;
     height: 1.2em;
-    flex: none;
+    margin-right: .25em;
+    /* Center each icon on the capital letters, relative to the text baseline. */
+    vertical-align: -.27em;
+    vertical-align: calc(.5cap - .6em);
     fill: none;
     stroke: currentColor;
     stroke-width: 1.8;
@@ -126,6 +129,7 @@ li::after {
 }
 
 h3 { font-size: 1.2rem; line-height: 1.4; text-wrap: pretty; }
+h3 a { color: #3078bc; }
 .venue { display: inline-block; color: var(--red); font-size: .9em; margin-left: .25em; }
 .authors { margin-top: .2rem; font-size: 1.04rem; color: #4a596a; text-wrap: pretty; }
 .author-link { color: inherit; font-weight: 400; text-decoration: underline; text-decoration-color: #b8c6d3; }
@@ -165,6 +169,16 @@ h3 { font-size: 1.2rem; line-height: 1.4; text-wrap: pretty; }
 
 @media (max-width: 700px) {
     .profiles { display: grid; grid-template-columns: max-content max-content; }
+}
+
+@media (max-width: 599px) {
+    #about { grid-template-columns: 1fr; row-gap: 1.25rem; }
+    .portrait {
+        grid-column: 1;
+        justify-self: center;
+        width: min(60vw, 15rem);
+    }
+    h1 { font-size: min(9vw, 2.45rem); }
 }
 
 @media (max-width: 380px) {
