@@ -14,7 +14,7 @@ function linkifyAuthors(authorList) {
     return authorList.map((name, index) => {
         const linkedName = authorUrls[name] 
             ? `<a href="${authorUrls[name]}" class="author-link" target="_blank">${name}</a>`
-            : name;
+            : name === "Alireza Kaviani" ? `<strong>${name}</strong>` : name;
         
         if (index === authorList.length - 1) return linkedName;
         if (index === authorList.length - 2) return `${linkedName}, and `;
@@ -26,14 +26,14 @@ function createPublication(title, pdfLink, conference, conferenceShort, authorLi
     const titleMarkup = pdfLink
         ? `<a href="${pdfLink}" target="_blank">${title}</a>`
         : title;
-    const conferenceMarkup = conferenceShort
-        ? ` <span class="conference">(${conferenceShort})</span>`
+    const venue = conferenceShort
+        ? `<span class="venue" title="${conference || conferenceShort}">(${conferenceShort})</span>`
         : '';
 
     return `
         <li>
-            <strong>${titleMarkup}</strong>${conferenceMarkup}<br>
-            ${linkifyAuthors(authorList)}
+            <h3>${titleMarkup} ${venue}</h3>
+            <div class="authors">${linkifyAuthors(authorList)}</div>
         </li>
     `.trim();
 }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <title>Alireza Kaviani</title>
+  <style>
+    svg { color: #2366a5 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #87c4ff }
+    }
+  </style>
+  <path d="M2 10 6 2 14 6 10 14Z M2 10 14 6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g fill="currentColor">
+    <circle cx="2" cy="10" r="2"/>
+    <circle cx="6" cy="2" r="2"/>
+    <circle cx="14" cy="6" r="2"/>
+    <circle cx="10" cy="14" r="2"/>
+  </g>
+</svg>

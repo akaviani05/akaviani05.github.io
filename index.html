@@ -27,7 +27,8 @@
     <meta name="twitter:description" content="Research interests include graph algorithms, complexity theory, fair division, and algorithmic game theory.">
     <meta name="twitter:image" content="https://akaviani05.github.io/photo2.jpg">
 
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <script src="authors.js"></script>
     <script data-goatcounter="https://akaviani.goatcounter.com/count"
@@ -58,6 +59,7 @@
         "Fair Division"
       ],
       "sameAs":[
+        "https://dblp.org/pid/27/4406-1.html",
         "https://scholar.google.com/citations?user=hfnDOPwAAAAJ&hl=en",
         "https://www.alphaxiv.org/@alireza-kaviani",
         "https://codeforces.com/profile/alireza_kaviani",
@@ -94,10 +96,12 @@
     </script>
 </head>
 <body>
-    <div class="container">
-        <img src="photo2.jpg" alt="Alireza Kaviani's Photo" class="photo">
-        <section id="about" class="section">
-            <h1>Alireza Kaviani</h1>
+    <main>
+        <section id="about">
+            <div class="portrait">
+                <img src="photo2.jpg" alt="Alireza Kaviani" width="3000" height="2997">
+            </div>
+            <h1>Alireza Kaviani <span hidden lang="fa" dir="rtl">علیرضا کاویانی</span></h1>
             <p>
                 I am an undergraduate student in Computer Engineering at Sharif University of Technology, expected to graduate in 2027. I am fortunate to be working with
                 <a href="https://sites.google.com/view/masoudseddighin">Prof. Masoud Seddighin</a>
@@ -105,8 +109,30 @@
                 <a href="https://www.cs.umd.edu/~hajiagha/">Prof. MohammadTaghi Hajiaghayi</a>.
             </p>
             <p>I have a broad interest in Theoretical Computer Science, especially in Graph Algorithms, Complexity Theory, and Algorithmic Game Theory.</p>
-            <p>Email: akaviani05 [at] gmail [dot] com</p>
-            <p><a href="CV.pdf" target="_blank">CV</a>, <a href="https://scholar.google.com/citations?user=hfnDOPwAAAAJ&hl=en" target="_blank">Google Scholar</a>, <a href="https://www.alphaxiv.org/@alireza-kaviani" target="_blank">AlphaXiv</a></p>
+            <div class="contact">
+                <div class="email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+                    akaviani05 [at] gmail [dot] com
+                </div>
+                <div class="profiles">
+                    <a href="CV.pdf" target="_blank">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
+                        CV
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=hfnDOPwAAAAJ&amp;hl=en" target="_blank">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"/></svg>
+                        Google Scholar
+                    </a>
+                    <a href="https://dblp.org/pid/27/4406-1.html" target="_blank">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h4v16H3zM7 6h5v14H7zM13 5l4-1 5 15-4 1zM3 8h4m0 8h5"/></svg>
+                        DBLP
+                    </a>
+                    <a href="https://www.alphaxiv.org/@alireza-kaviani" target="_blank">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-3 7-6 14-12 14-8 0-7-14 1-14 7 0 6 14 11 14" stroke-width="2.5"/></svg>
+                        alphaXiv
+                    </a>
+                </div>
+            </div>
         </section>
         <!-- <section id="research" class="section">
             <h2>Research</h2>
@@ -117,7 +143,7 @@
             </ul>
         </section> -->
         <section id="publications" class="section">
-            <h1>Publications</h1>
+            <h2>Publications</h2>
             <ul>
                 <script>
                     document.write(createPublication(
@@ -164,8 +190,9 @@
         </section>
         <section id="competitive-programming" class="section">
             <h2>Competitive Programming</h2>
-            <strong><a href="https://codeforces.com/profile/alireza_kaviani" target="_blank">Codeforces</a></strong>, <strong><a href="https://stats.ioinformatics.org/people/7479" target="_blank">IOI</a></strong>
+            <a href="https://codeforces.com/profile/alireza_kaviani" target="_blank">Codeforces ↗</a>
+            <a href="https://stats.ioinformatics.org/people/7479" target="_blank">IOI ↗</a>
         </section>
-    </div>
+    </main>
 </body>
 </html>
